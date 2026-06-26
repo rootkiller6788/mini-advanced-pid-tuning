@@ -1,0 +1,1 @@
+import os,sys; base=sys.argv[1]; print("helper ready")
